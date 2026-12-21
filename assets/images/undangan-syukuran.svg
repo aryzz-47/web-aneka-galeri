@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi undangan khitan dan syukuran">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAFBF2"/>
+      <stop offset="1" stop-color="#DDF4EF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0E9F8A"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0F766E" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="500" cy="110" r="120" fill="#30D158" opacity=".14"/>
+  <circle cx="90" cy="500" r="140" fill="#64D2FF" opacity=".14"/>
+  <g filter="url(#s)" transform="rotate(-5 300 300)">
+    <rect x="132" y="96" width="336" height="408" rx="26" fill="url(#card)"/>
+    <rect x="150" y="114" width="300" height="372" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity=".38" stroke-width="2"/>
+    <path d="M300 168c-50 0-88 36-88 82v150h176V250c0-46-38-82-88-82z" fill="#FFFFFF" opacity=".08"/>
+    <path d="M300 190c-38 0-66 27-66 60v130h132V250c0-33-28-60-66-60z" fill="none" stroke="#C7F3E6" stroke-width="2" stroke-dasharray="4 6"/>
+    <path d="M300 246a38 38 0 1 1 0 76 38 38 0 0 1 0-76z" fill="none" stroke="#F5D48A" stroke-width="3"/>
+    <path d="M318 266l-12 12 26 6-22 14 4 10" fill="none" stroke="#F5D48A" stroke-width="3" stroke-linecap="round"/>
+    <text x="300" y="376" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#FFFFFF">Syukuran</text>
+    <text x="300" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4" fill="#C7F3E6">KHITAN &amp; AQIQAH</text>
+    <path d="M300 438c-12-16-34-6-34 10 0 16 34 34 34 34s34-18 34-34c0-16-22-26-34-10z" fill="#F5D48A" opacity=".85"/>
+    <g fill="#FFFFFF" opacity=".5">
+      <circle cx="180" cy="150" r="2.5"/><circle cx="420" cy="150" r="2.5"/>
+      <circle cx="180" cy="450" r="2.5"/><circle cx="420" cy="450" r="2.5"/>
+    </g>
+  </g>
+</svg>

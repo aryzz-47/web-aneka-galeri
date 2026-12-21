@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi cetak foto besar dengan bingkai">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F0EA"/>
+      <stop offset="1" stop-color="#E9E2D6"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5E3C"/>
+      <stop offset="1" stop-color="#5C3A22"/>
+    </linearGradient>
+    <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#64D2FF"/>
+      <stop offset=".55" stop-color="#0A84FF"/>
+      <stop offset="1" stop-color="#30D158"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#1D1D1F" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="500" cy="110" r="110" fill="#FF9F0A" opacity=".12"/>
+  <circle cx="90" cy="520" r="130" fill="#0A84FF" opacity=".1"/>
+  <g filter="url(#s)">
+    <rect x="96" y="118" width="408" height="364" rx="16" fill="url(#frame)"/>
+    <rect x="118" y="140" width="364" height="320" rx="8" fill="#F7F5F0"/>
+    <rect x="136" y="158" width="328" height="284" rx="4" fill="url(#scene)"/>
+    <circle cx="412" cy="224" r="34" fill="#FFFFFF" opacity=".8"/>
+    <path d="M136 362l74-84 62 54 48-42 74 72 0 80H136z" fill="#0B6E4F" opacity=".65"/>
+    <path d="M136 392c56-30 96-26 132 4s78 26 120-10v56H136z" fill="#0B4F3A" opacity=".55"/>
+    <rect x="236" y="482" width="128" height="14" rx="7" fill="#3F2816" opacity=".6"/>
+  </g>
+</svg>

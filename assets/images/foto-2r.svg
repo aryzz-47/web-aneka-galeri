@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi cetak foto glossy">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFF6FF"/>
+      <stop offset="1" stop-color="#E3EDFF"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9F0A"/>
+      <stop offset=".55" stop-color="#FF6B6B"/>
+      <stop offset="1" stop-color="#BF5AF2"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#1D1D1F" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="100" cy="110" r="100" fill="#0A84FF" opacity=".1"/>
+  <circle cx="520" cy="500" r="120" fill="#30D158" opacity=".1"/>
+  <g filter="url(#s)">
+    <g transform="rotate(-14 240 320)">
+      <rect x="106" y="176" width="220" height="300" rx="14" fill="#FFFFFF"/>
+      <rect x="122" y="192" width="188" height="238" rx="8" fill="url(#sky)"/>
+      <circle cx="216" cy="268" r="30" fill="#FFFFFF" opacity=".75"/>
+      <path d="M122 372c40-46 72-48 104-16 22 22 44 20 84-10v84H122z" fill="#1D1D1F" opacity=".28"/>
+      <rect x="122" y="446" width="112" height="9" rx="4.5" fill="#1D1D1F" opacity=".14"/>
+    </g>
+    <g transform="rotate(8 360 300)">
+      <rect x="250" y="136" width="220" height="300" rx="14" fill="#FFFFFF"/>
+      <rect x="266" y="152" width="188" height="238" rx="8" fill="url(#sky)"/>
+      <circle cx="360" cy="228" r="30" fill="#FFFFFF" opacity=".75"/>
+      <path d="M266 332c40-46 72-48 104-16 22 22 44 20 84-10v84H266z" fill="#1D1D1F" opacity=".28"/>
+      <rect x="266" y="406" width="112" height="9" rx="4.5" fill="#1D1D1F" opacity=".14"/>
+    </g>
+    <g transform="rotate(24 400 380)">
+      <rect x="300" y="260" width="220" height="300" rx="14" fill="#FFFFFF"/>
+      <rect x="316" y="276" width="188" height="238" rx="8" fill="url(#sky)"/>
+      <circle cx="410" cy="352" r="30" fill="#FFFFFF" opacity=".75"/>
+      <path d="M316 456c40-46 72-48 104-16 22 22 44 20 84-10v84H316z" fill="#1D1D1F" opacity=".28"/>
+      <rect x="316" y="530" width="112" height="9" rx="4.5" fill="#1D1D1F" opacity=".14"/>
+    </g>
+  </g>
+</svg>

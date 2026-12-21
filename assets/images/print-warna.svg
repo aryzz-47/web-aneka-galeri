@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi print warna A4 dan F4">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F9FF"/>
+      <stop offset="1" stop-color="#E8F1FF"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F6F8FC"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1D1D1F" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="510" cy="110" r="110" fill="#BF5AF2" opacity=".1"/>
+  <circle cx="90" cy="500" r="130" fill="#FFD60A" opacity=".12"/>
+  <g filter="url(#s)">
+    <rect x="146" y="108" width="308" height="384" rx="18" fill="url(#paper)" transform="rotate(-4 300 300)"/>
+    <g transform="rotate(-4 300 300)">
+      <rect x="180" y="142" width="120" height="12" rx="6" fill="#1D1D1F" opacity=".7"/>
+      <rect x="180" y="168" width="200" height="8" rx="4" fill="#1D1D1F" opacity=".22"/>
+      <rect x="180" y="186" width="170" height="8" rx="4" fill="#1D1D1F" opacity=".18"/>
+      <circle cx="230" cy="278" r="46" fill="#00AEEF"/>
+      <circle cx="286" cy="278" r="46" fill="#FF375F" opacity=".82"/>
+      <circle cx="258" cy="330" r="46" fill="#FFD60A" opacity=".86"/>
+      <circle cx="314" cy="330" r="46" fill="#1D1D1F" opacity=".82"/>
+      <rect x="180" y="404" width="120" height="8" rx="4" fill="#1D1D1F" opacity=".18"/>
+      <rect x="180" y="422" width="90" height="8" rx="4" fill="#1D1D1F" opacity=".12"/>
+    </g>
+    <g transform="translate(330 390)">
+      <rect x="0" y="0" width="170" height="110" rx="18" fill="#1C1C1E"/>
+      <rect x="16" y="16" width="138" height="42" rx="10" fill="#3A3A3C"/>
+      <circle cx="34" cy="37" r="8" fill="#30D158"/>
+      <rect x="16" y="70" width="138" height="24" rx="8" fill="#2C2C2E"/>
+      <rect x="94" y="76" width="48" height="12" rx="6" fill="#0A84FF"/>
+    </g>
+  </g>
+</svg>

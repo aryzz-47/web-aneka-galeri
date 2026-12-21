@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi cetak banner dan spanduk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFF8FF"/>
+      <stop offset="1" stop-color="#E5F0FF"/>
+    </linearGradient>
+    <linearGradient id="banner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF9F0A"/>
+      <stop offset=".55" stop-color="#FF375F"/>
+      <stop offset="1" stop-color="#BF5AF2"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#1D1D1F" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="510" cy="100" r="110" fill="#0A84FF" opacity=".1"/>
+  <circle cx="90" cy="510" r="130" fill="#FF375F" opacity=".1"/>
+  <g filter="url(#s)">
+    <rect x="86" y="172" width="428" height="250" rx="20" fill="url(#banner)" transform="rotate(-4 300 297)"/>
+    <g transform="rotate(-4 300 297)">
+      <circle cx="150" cy="246" r="34" fill="#FFFFFF" opacity=".28"/>
+      <path d="M126 246l18 18 34-38" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="300" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#FFFFFF">ANEKA</text>
+      <text x="300" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="10" fill="#FFFFFF" opacity=".92">GALERI</text>
+      <rect x="228" y="350" width="144" height="8" rx="4" fill="#FFFFFF" opacity=".55"/>
+      <circle cx="456" cy="360" r="30" fill="#FFFFFF" opacity=".2"/>
+      <path d="M442 360h28M456 346v28" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    </g>
+    <g>
+      <rect x="96" y="132" width="26" height="30" rx="8" fill="#1C1C1E"/>
+      <rect x="478" y="132" width="26" height="30" rx="8" fill="#1C1C1E"/>
+      <rect x="96" y="430" width="26" height="30" rx="8" fill="#1C1C1E"/>
+      <rect x="478" y="430" width="26" height="30" rx="8" fill="#1C1C1E"/>
+    </g>
+  </g>
+  <g fill="#1D1D1F" opacity=".18">
+    <circle cx="160" cy="508" r="4"/><circle cx="180" cy="508" r="4"/><circle cx="200" cy="508" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi laminating A4 dan F4">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2F7FF"/>
+      <stop offset="1" stop-color="#E8F0FF"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#FFFFFF" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#64D2FF"/>
+      <stop offset="1" stop-color="#0A84FF"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1D1D1F" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="500" cy="110" r="110" fill="#0A84FF" opacity=".1"/>
+  <circle cx="100" cy="510" r="130" fill="#64D2FF" opacity=".12"/>
+  <g filter="url(#s)" transform="rotate(-6 300 300)">
+    <rect x="154" y="102" width="292" height="396" rx="18" fill="#FFFFFF"/>
+    <rect x="176" y="124" width="248" height="352" rx="10" fill="#F7F9FF" stroke="#DCE6F5" stroke-width="2"/>
+    <rect x="204" y="156" width="192" height="150" rx="8" fill="url(#photo)"/>
+    <circle cx="344" cy="204" r="24" fill="#FFFFFF" opacity=".75"/>
+    <path d="M204 288l52-58 42 34 32-26 66 60v8H204z" fill="#0B4F8A" opacity=".35"/>
+    <g fill="#1D1D1F" opacity=".24">
+      <rect x="204" y="336" width="192" height="9" rx="4.5"/>
+      <rect x="204" y="358" width="150" height="9" rx="4.5"/>
+      <rect x="204" y="380" width="174" height="9" rx="4.5"/>
+      <rect x="204" y="402" width="120" height="9" rx="4.5"/>
+    </g>
+    <path d="M154 102h120L154 258z" fill="url(#gloss)"/>
+    <path d="M276 498h170v-92z" fill="url(#gloss)" opacity=".6"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".8">
+    <circle cx="486" cy="424" r="6"/><circle cx="510" cy="444" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Dashboard admin Aneka Galeri — kelola pesanan, status, stok, dan harga produk.">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dashboard Admin — Aneka Galeri</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1c1c1e',
+            brand: '#0a84ff',
+            muted: '#6e6e73'
+          },
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', '"Segoe UI"', 'Roboto', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="3.5" width="14" height="17" rx="3"></rect>
+      <path d="M8.5 8h7M8.5 11.5h5"></path>
+      <circle cx="15" cy="15.5" r="2.2"></circle>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.5"></circle>
+      <path d="M12 7.5V12l3 2"></path>
+    </symbol>
+    <symbol id="i-admin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.5 19 6v5.4c0 4.2-2.8 7.4-7 9.1-4.2-1.7-7-4.9-7-9.1V6l7-2.5Z"></path>
+      <path d="m9.3 12 1.9 1.9 3.6-3.8"></path>
+    </symbol>
+    <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 3.5 8 4v9l-8 4-8-4v-9l8-4Z"></path>
+      <path d="m4 7.5 8 4 8-4M12 11.5v9"></path>
+    </symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="6" width="17" height="13" rx="3"></rect>
+      <path d="M3.5 10h17M15.5 14.5h2"></path>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-4a8.4 8.4 0 1 1 15.4-4.4Z"></path>
+      <path d="M9.2 8.4c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.2 2.1.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .6-.4 1.5-1 1.8-.5.3-1.2.4-2 .3-3.5-.6-6.2-3.2-6.9-6.6-.2-.8 0-1.5.3-2Z"></path>
+    </symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z"></path>
+      <path d="m13.5 6.5 3 3"></path>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M12 5v14M5 12h14"></path>
+    </symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M5 12h14"></path>
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M6 6l12 12M18 6 6 18"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12.5 4.3 4.3L19 7"></path>
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 4h6v6M20 4l-9 9"></path>
+      <path d="M19 14.5v3.7a1.8 1.8 0 0 1-1.8 1.8H5.8A1.8 1.8 0 0 1 4 18.2V6.8A1.8 1.8 0 0 1 5.8 5h3.7"></path>
+    </symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 4H6.5A1.5 1.5 0 0 0 5 5.5v13A1.5 1.5 0 0 0 6.5 20H10"></path>
+      <path d="M14 8l4 4-4 4M18 12H9"></path>
+    </symbol>
+    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 9.5 6 4.5h12l1.5 5"></path>
+      <path d="M4.5 9.5c0 1.5 1.1 2.5 2.5 2.5s2.5-1 2.5-2.5c0 1.5 1 2.5 2.5 2.5s2.5-1 2.5-2.5c0 1.5 1 2.5 2.5 2.5s2.5-1 2.5-2.5"></path>
+      <path d="M5.5 12v7.5h13V12M9.5 19.5v-5h5v5"></path>
+    </symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3.5 6.5h10v10h-10zM13.5 10h4l3 3v3.5h-7z"></path>
+      <circle cx="7.5" cy="17.5" r="1.8"></circle>
+      <circle cx="17" cy="17.5" r="1.8"></circle>
+    </symbol>
+    <symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.5"></path>
+      <path d="M4 4.5v4h4M12 8v4l2.5 1.5"></path>
+    </symbol>
+  </svg>
+
+  <!-- Login PIN -->
+  <div id="loginScreen" class="login-screen">
+    <div id="loginCard" class="login-card">
+      <div class="login-logo" aria-hidden="true">
+        <svg width="30" height="30"><use href="#i-logo"></use></svg>
+      </div>
+      <h1>Dashboard Admin</h1>
+      <p>Masukkan PIN untuk mengelola pesanan, stok, dan harga Aneka Galeri.</p>
+      <form id="loginForm" novalidate>
+        <label class="sr-only" for="pinInput">PIN Admin</label>
+        <input id="pinInput" class="input pin-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" autocomplete="one-time-code" placeholder="••••" aria-describedby="loginError">
+        <p id="loginError" class="login-error" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-lg w-full">Masuk Dashboard</button>
+      </form>
+      <a href="index.html" class="btn btn-ghost btn-sm mt-2 w-full">Kembali ke Toko</a>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="adminApp" class="hidden">
+    <header class="admin-header">
+      <div class="page-shell admin-header-inner">
+        <a href="index.html" class="admin-brand" aria-label="Aneka Galeri — lihat toko">
+          <span class="island-logo" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-logo"></use></svg>
+          </span>
+          <span>
+            <strong>Aneka Galeri</strong>
+            <span>Admin Panel</span>
+          </span>
+        </a>
+        <div class="flex items-center gap-1">
+          <a href="index.html" class="icon-btn" aria-label="Lihat toko" title="Lihat toko">
+            <svg width="20" height="20" aria-hidden="true"><use href="#i-external"></use></svg>
+          </a>
+          <button type="button" id="logoutBtn" class="icon-btn" aria-label="Keluar dari dashboard" title="Keluar">
+            <svg width="20" height="20" aria-hidden="true"><use href="#i-logout"></use></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell admin-main">
+      <div class="admin-title-row">
+        <div class="min-w-0">
+          <p class="eyebrow">Dashboard Admin</p>
+          <h1>Kelola toko.</h1>
+          <p id="adminToday">Memuat tanggal...</p>
+        </div>
+        <div id="adminStoreStatus" class="status-pill" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="adminStoreStatusLabel">Buka</span>
+        </div>
+      </div>
+
+      <section class="stat-grid" aria-label="Ringkasan pesanan">
+        <div class="stat-card stat-blue">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-history"></use></svg>
+          </span>
+          <span class="stat-label">Total Pesanan</span>
+          <strong class="stat-value" id="statTotalOrders">0</strong>
+        </div>
+        <div class="stat-card stat-amber">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-clock"></use></svg>
+          </span>
+          <span class="stat-label">Perlu Konfirmasi</span>
+          <strong class="stat-value" id="statPending">0</strong>
+        </div>
+        <div class="stat-card stat-green">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-check"></use></svg>
+          </span>
+          <span class="stat-label">Pesanan Selesai</span>
+          <strong class="stat-value" id="statCompleted">0</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-wallet"></use></svg>
+          </span>
+          <span class="stat-label">Total Omzet</span>
+          <strong class="stat-value" id="statRevenue">Rp0</strong>
+        </div>
+      </section>
+
+      <div class="admin-tabs-row">
+        <div class="segmented" role="tablist" aria-label="Menu admin">
+          <button type="button" id="tabOrders" class="is-active" role="tab" aria-selected="true" data-tab="orders">Pesanan</button>
+          <button type="button" id="tabProducts" role="tab" aria-selected="false" data-tab="products">Produk &amp; Stok</button>
+        </div>
+        <span class="text-[11px] font-semibold text-muted">Data tersinkron via localStorage</span>
+      </div>
+
+      <!-- Pesanan -->
+      <section id="ordersPanel" aria-label="Manajemen pesanan">
+        <div id="orderFilterTabs" class="filter-tabs mb-4" role="tablist" aria-label="Filter status pesanan"></div>
+        <div id="ordersList" class="order-list"></div>
+        <div id="ordersEmpty" class="empty-state hidden">
+          <span class="empty-icon" aria-hidden="true">
+            <svg width="28" height="28"><use href="#i-history"></use></svg>
+          </span>
+          <h3>Belum ada pesanan</h3>
+          <p>Pesanan dari halaman pelanggan akan muncul di sini secara otomatis.</p>
+          <a href="index.html" class="btn btn-primary btn-sm">Buka Halaman Toko</a>
+        </div>
+      </section>
+
+      <!-- Produk -->
+      <section id="productsPanel" class="hidden" aria-label="Manajemen produk dan stok">
+        <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
+          <div class="min-w-0">
+            <p class="eyebrow">Manajemen Produk</p>
+            <h2 class="text-xl font-extrabold tracking-tight">Harga &amp; Stok</h2>
+            <p id="productAdminSummary" class="mt-1 text-xs font-semibold text-muted">0 produk</p>
+          </div>
+          <button type="button" id="addProductBtn" class="btn btn-primary btn-sm">
+            <svg width="16" height="16" aria-hidden="true"><use href="#i-plus"></use></svg>
+            Tambah Produk
+          </button>
+        </div>
+        <div id="productsList" class="product-admin-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal Produk -->
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="product"></div>
+    <div class="modal-card modal-wide" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <div class="modal-close-row">
+        <h2 id="productModalTitle">Tambah Produk</h2>
+        <button type="button" id="productModalClose" class="icon-btn" aria-label="Tutup form produk">
+          <svg width="22" height="22" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+      <form id="productForm" class="form-stack" novalidate>
+        <input type="hidden" id="productId">
+        <div class="field">
+          <label class="field-label" for="productName">Nama Produk</label>
+          <input id="productName" class="input" type="text" maxlength="70" placeholder="Contoh: Cetak Brosur A5" required>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="field">
+            <label class="field-label" for="productCategory">Kategori</label>
+            <select id="productCategory" class="select"></select>
+          </div>
+          <div class="field">
+            <label class="field-label" for="productUnit">Satuan</label>
+            <input id="productUnit" class="input" type="text" maxlength="16" placeholder="pcs">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="field">
+            <label class="field-label" for="productPrice">Harga (Rp)</label>
+            <input id="productPrice" class="input tabular" type="number" min="0" step="100" inputmode="numeric" placeholder="0" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="productStock">Stok</label>
+            <input id="productStock" class="input tabular" type="number" min="0" step="1" inputmode="numeric" placeholder="0" required>
+          </div>
+        </div>
+        <div class="field">
+          <label class="field-label" for="productDescription">Deskripsi</label>
+          <textarea id="productDescription" class="textarea" maxlength="220" placeholder="Deskripsi singkat produk."></textarea>
+        </div>
+        <div class="field">
+          <label class="field-label" for="productImage">Path Gambar</label>
+          <input id="productImage" class="input" type="text" maxlength="200" placeholder="assets/images/fallback.svg">
+          <span class="field-hint">Kosongkan untuk memakai gambar fallback. Isi path foto asli di folder assets/images/ jika sudah tersedia.</span>
+        </div>
+        <img id="productImagePreview" class="product-preview" alt="Pratinjau gambar produk">
+        <p id="productFormError" class="checkout-error hidden" role="alert"></p>
+        <div class="flex gap-2">
+          <button type="button" id="productCancelBtn" class="btn btn-secondary flex-1">Batal</button>
+          <button type="submit" id="productSaveBtn" class="btn btn-primary flex-1">Simpan Produk</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Konfirmasi -->
+  <div id="confirmModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="confirm"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <div class="modal-icon" id="confirmIcon" aria-hidden="true" style="background:#ffebee;color:var(--red-dark);">
+        <svg width="26" height="26"><use href="#i-x"></use></svg>
+      </div>
+      <h2 id="confirmTitle" class="modal-title">Batalkan pesanan?</h2>
+      <p id="confirmMessage" class="modal-text">Stok produk akan dikembalikan ke toko.</p>
+      <div class="modal-actions">
+        <button type="button" id="confirmOkBtn" class="btn btn-danger-soft btn-lg">Ya, Batalkan</button>
+        <button type="button" id="confirmCancelBtn" class="btn btn-secondary">Kembali</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastStack" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi undangan nikah softcover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7EC"/>
+      <stop offset="1" stop-color="#FFE8E0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFF9F0"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#7A4A2A" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="520" cy="100" r="120" fill="#FF9F0A" opacity=".14"/>
+  <circle cx="90" cy="520" r="140" fill="#FF375F" opacity=".1"/>
+  <g filter="url(#s)" transform="rotate(-8 300 310)">
+    <rect x="130" y="100" width="340" height="400" rx="26" fill="url(#card)"/>
+    <rect x="152" y="122" width="296" height="356" rx="18" fill="none" stroke="#E8CDB8" stroke-width="2"/>
+    <path d="M300 180c-48 0-82 32-82 76v120h164V256c0-44-34-76-82-76z" fill="#FFF1E6"/>
+    <path d="M300 202c-34 0-58 23-58 54v102h116V256c0-31-24-54-58-54z" fill="none" stroke="#D9A77C" stroke-width="3"/>
+    <text x="300" y="294" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#6B3F2A">A &amp; S</text>
+    <text x="300" y="330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="4" fill="#A97858">THE WEDDING</text>
+    <path d="M300 360c-18-24-52-10-52 16 0 26 52 54 52 54s52-28 52-54c0-26-34-40-52-16z" fill="#FF9F0A" opacity=".8"/>
+    <text x="300" y="466" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#A97858">08 . 08 . 2027</text>
+    <g fill="none" stroke="#7FA88B" stroke-width="3" stroke-linecap="round">
+      <path d="M168 420c20-30 34-36 54-18M432 190c-20 30-34 36-54 18"/>
+      <path d="M182 408c-12-14-14-26-2-36M418 202c12 14 14 26 2 36"/>
+    </g>
+  </g>
+</svg>

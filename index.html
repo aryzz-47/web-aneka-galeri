@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Aneka Galeri — percetakan dan fotocopy lengkap. Undangan, cetak foto, fotocopy, print warna, jilid, banner, stiker, laminating. Order cepat via WhatsApp.">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Aneka Galeri">
+  <title>Aneka Galeri — Percetakan &amp; Fotocopy Lengkap</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#1c1c1e',
+            brand: '#0a84ff',
+            muted: '#6e6e73'
+          },
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', '"Segoe UI"', 'Roboto', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#menu">Lewati ke katalog</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="3.5" width="14" height="17" rx="3"></rect>
+      <path d="M8.5 8h7M8.5 11.5h5"></path>
+      <circle cx="15" cy="15.5" r="2.2"></circle>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="8.5"></circle>
+      <path d="M12 7.5V12l3 2"></path>
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m3.5 10.8 8.5-7 8.5 7"></path>
+      <path d="M5.5 9.5V19a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5"></path>
+      <path d="M9.8 20v-5.2h4.4V20"></path>
+    </symbol>
+    <symbol id="i-history" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.5"></path>
+      <path d="M4 4.5v4h4M12 8v4l2.5 1.5"></path>
+    </symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 8h14l-1.2 10.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"></path>
+      <path d="M9 8V6.5a3 3 0 0 1 6 0V8"></path>
+    </symbol>
+    <symbol id="i-admin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.5 19 6v5.4c0 4.2-2.8 7.4-7 9.1-4.2-1.7-7-4.9-7-9.1V6l7-2.5Z"></path>
+      <path d="m9.3 12 1.9 1.9 3.6-3.8"></path>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5" y="10.5" width="14" height="10" rx="3"></rect>
+      <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"></path>
+      <circle cx="12" cy="15.5" r="1.2"></circle>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M12 5v14M5 12h14"></path>
+    </symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <path d="M5 12h14"></path>
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 7h15M9.5 7V5.2A1.2 1.2 0 0 1 10.7 4h2.6a1.2 1.2 0 0 1 1.2 1.2V7"></path>
+      <path d="m6.8 7 .8 11.2A2 2 0 0 0 9.6 20h4.8a2 2 0 0 0 2-1.8L17.2 7M10 11v5M14 11v5"></path>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L4 20l1.1-4a8.4 8.4 0 1 1 15.4-4.4Z"></path>
+      <path d="M9.2 8.4c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.3 0 .6.5.9 1.2 1.6 2.2 2.1.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .6-.4 1.5-1 1.8-.5.3-1.2.4-2 .3-3.5-.6-6.2-3.2-6.9-6.6-.2-.8 0-1.5.3-2Z"></path>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s6.5-5.2 6.5-10.4A6.5 6.5 0 0 0 5.5 10.6C5.5 15.8 12 21 12 21Z"></path>
+      <circle cx="12" cy="10.5" r="2.3"></circle>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.2 4.5 9.4 8 8 10a13 13 0 0 0 6 6l2-1.4 3.5 2.2-.5 2.4c-.2 1-1.1 1.7-2.1 1.6C10.6 20.2 3.8 13.4 3.2 7.1c-.1-1 .6-1.9 1.6-2.1l2.4-.5Z"></path>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="m12 3.4 2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.8L12 3.4Z"></path>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14M13 6l6 6-6 6"></path>
+    </symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m14.5 6-6 6 6 6"></path>
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M6 6l12 12M18 6 6 18"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12.5 4.3 4.3L19 7"></path>
+    </symbol>
+    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 9.5 6 4.5h12l1.5 5"></path>
+      <path d="M4.5 9.5c0 1.5 1.1 2.5 2.5 2.5s2.5-1 2.5-2.5c0 1.5 1 2.5 2.5 2.5s2.5-1 2.5-2.5c0 1.5 1 2.5 2.5 2.5s2.5-1 2.5-2.5"></path>
+      <path d="M5.5 12v7.5h13V12M9.5 19.5v-5h5v5"></path>
+    </symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3.5 6.5h10v10h-10zM13.5 10h4l3 3v3.5h-7z"></path>
+      <circle cx="7.5" cy="17.5" r="1.8"></circle>
+      <circle cx="17" cy="17.5" r="1.8"></circle>
+    </symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z"></path>
+      <path d="m13.5 6.5 3 3"></path>
+    </symbol>
+    <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 3.5 8 4v9l-8 4-8-4v-9l8-4Z"></path>
+      <path d="m4 7.5 8 4 8-4M12 11.5v9"></path>
+    </symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="6" width="17" height="13" rx="3"></rect>
+      <path d="M3.5 10h17M15.5 14.5h2"></path>
+    </symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.5 13.6 8l4.4 1.6-4.4 1.6L12 15.6l-1.6-4.4L6 9.6 10.4 8 12 3.5Z"></path>
+      <path d="M18.5 15.5 19.2 17l1.5.7-1.5.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.5Z"></path>
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 4h6v6M20 4l-9 9"></path>
+      <path d="M19 14.5v3.7a1.8 1.8 0 0 1-1.8 1.8H5.8A1.8 1.8 0 0 1 4 18.2V6.8A1.8 1.8 0 0 1 5.8 5h3.7"></path>
+    </symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m20.5 3.5-8 17-2.8-6.7-6.7-2.8 17.5-7.5Z"></path>
+      <path d="m9.7 13.8 4.8-4.8"></path>
+    </symbol>
+  </svg>
+
+  <!-- Dynamic Island Floating Navbar -->
+  <header id="dynamicIsland" class="dynamic-island" aria-label="Navigasi utama">
+    <div class="island-row">
+      <a href="#top" class="island-brand" aria-label="Aneka Galeri, kembali ke atas">
+        <span class="island-logo" aria-hidden="true">
+          <svg width="20" height="20"><use href="#i-logo"></use></svg>
+        </span>
+        <span class="island-name">
+          <strong>Aneka Galeri</strong>
+          <span>Print &amp; Copy</span>
+        </span>
+      </a>
+      <nav class="island-actions" aria-label="Aksi cepat">
+        <span id="islandStoreStatus" class="island-status" role="status" aria-live="polite">
+          <span class="island-status-dot" aria-hidden="true"></span>
+          <span id="islandStoreStatusLabel">Buka</span>
+        </span>
+        <a href="#menu" id="islandCatalogBtn" class="island-icon island-desktop-only" aria-label="Katalog" title="Katalog">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-store"></use></svg>
+        </a>
+        <button type="button" id="historyBtn" class="island-icon island-desktop-only" aria-label="Riwayat pesanan" title="Riwayat pesanan">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-history"></use></svg>
+        </button>
+        <a href="admin.html" class="island-icon island-admin" aria-label="Dashboard admin" title="Dashboard admin">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-lock"></use></svg>
+        </a>
+        <button type="button" id="cartBtn" class="island-icon island-desktop-only" aria-label="Buka keranjang" title="Keranjang">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-cart"></use></svg>
+          <span id="navCartBadge" class="island-cart-badge hidden" aria-hidden="true">0</span>
+        </button>
+      </nav>
+    </div>
+    <div class="island-expand" id="islandExpand" aria-hidden="true">
+      <div class="island-summary">
+        <span><strong id="navCartCount">0</strong> item</span>
+        <span class="island-total" id="navCartTotal">Rp0</span>
+      </div>
+      <button type="button" id="navCheckoutBtn" class="btn btn-primary btn-sm" tabindex="-1">Checkout</button>
+      <div class="island-notice" id="islandNotice" role="status" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main id="main" class="app-main">
+    <div class="page-shell">
+      <!-- Hero -->
+      <section id="top" class="hero-card" aria-labelledby="heroTitle">
+        <div class="hero-grid">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <div id="storeStatusPill" class="status-pill" role="status" aria-live="polite">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="storeStatusLabel">Buka</span>
+              </div>
+              <span class="text-xs font-semibold text-muted">Setiap hari · 08.00–22.00 WIB</span>
+            </div>
+            <p class="eyebrow mt-5">Percetakan &amp; Fotocopy Lengkap</p>
+            <h1 id="heroTitle" class="hero-title">Cetak rapi,<br><span>tanpa ribet.</span></h1>
+            <p class="hero-lead">Aneka Galeri bikin undangan, cetak foto, fotocopy, sampai banner jadi cepat dan rapi. Pilih layanan, checkout via WhatsApp, ambil di toko atau kirim.</p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary btn-lg">
+                Lihat Menu
+                <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a id="heroWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+                <svg width="18" height="18" aria-hidden="true"><use href="#i-wa"></use></svg>
+                Pesan via WhatsApp
+              </a>
+            </div>
+            <div class="hero-meta">
+              <p class="hero-meta-note" id="storeStatusNote">Tutup pukul 22.00 WIB</p>
+              <span class="text-muted" aria-hidden="true">•</span>
+              <p class="hero-meta-note tabular" id="wibClock">--.-- WIB</p>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img id="heroImg" alt="Ilustrasi percetakan dan fotocopy Aneka Galeri" width="1200" height="900" decoding="async">
+            <div class="hero-float-card">
+              <span class="hero-float-icon" aria-hidden="true">
+                <svg width="18" height="18"><use href="#i-check"></use></svg>
+              </span>
+              <div>
+                <strong>Stok real-time</strong>
+                <span>Langsung sinkron dengan admin</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Info strip -->
+      <div class="info-strip" aria-label="Informasi singkat toko">
+        <div class="info-card">
+          <span class="info-card-icon" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-clock"></use></svg>
+          </span>
+          <div class="min-w-0">
+            <strong>Buka Setiap Hari</strong>
+            <span>08.00 – 22.00 WIB</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-card-icon" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-pin"></use></svg>
+          </span>
+          <div class="min-w-0">
+            <strong>Lokasi Mudah</strong>
+            <span>Lihat titik toko di Google Maps</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="info-card-icon" aria-hidden="true">
+            <svg width="20" height="20"><use href="#i-wa"></use></svg>
+          </span>
+          <div class="min-w-0">
+            <strong>Order via WhatsApp</strong>
+            <span>0852-9325-0165</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Katalog -->
+      <section id="menu" class="section" aria-labelledby="menuTitle">
+        <div class="section-head">
+          <div class="min-w-0">
+            <p class="eyebrow">Katalog Layanan</p>
+            <h2 id="menuTitle" class="section-title">Pilih kebutuhan cetakmu.</h2>
+            <p class="section-lead">Harga jelas, stok ter-update. Tambahkan ke keranjang lalu checkout sekaligus via WhatsApp.</p>
+          </div>
+          <span id="productCount" class="hidden sm:inline-flex items-center rounded-full bg-white/80 px-3 py-2 text-[11px] font-bold text-muted shadow-sm">0 layanan</span>
+        </div>
+
+        <div id="categoryTabs" class="pill-tabs" role="tablist" aria-label="Filter kategori produk"></div>
+
+        <div id="productGrid" class="product-grid" aria-live="polite">
+          <div class="skeleton-card">
+            <div class="skeleton aspect-square"></div>
+            <div class="p-3">
+              <div class="skeleton h-3 w-1/3 rounded-full"></div>
+              <div class="skeleton mt-2 h-4 w-4/5 rounded-full"></div>
+              <div class="skeleton mt-4 h-5 w-1/2 rounded-full"></div>
+              <div class="skeleton mt-3 h-11 w-full rounded-2xl"></div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton aspect-square"></div>
+            <div class="p-3">
+              <div class="skeleton h-3 w-1/3 rounded-full"></div>
+              <div class="skeleton mt-2 h-4 w-4/5 rounded-full"></div>
+              <div class="skeleton mt-4 h-5 w-1/2 rounded-full"></div>
+              <div class="skeleton mt-3 h-11 w-full rounded-2xl"></div>
+            </div>
+          </div>
+          <div class="skeleton-card hidden sm:block">
+            <div class="skeleton aspect-square"></div>
+            <div class="p-3">
+              <div class="skeleton h-3 w-1/3 rounded-full"></div>
+              <div class="skeleton mt-2 h-4 w-4/5 rounded-full"></div>
+              <div class="skeleton mt-4 h-5 w-1/2 rounded-full"></div>
+              <div class="skeleton mt-3 h-11 w-full rounded-2xl"></div>
+            </div>
+          </div>
+          <div class="skeleton-card hidden sm:block">
+            <div class="skeleton aspect-square"></div>
+            <div class="p-3">
+              <div class="skeleton h-3 w-1/3 rounded-full"></div>
+              <div class="skeleton mt-2 h-4 w-4/5 rounded-full"></div>
+              <div class="skeleton mt-4 h-5 w-1/2 rounded-full"></div>
+              <div class="skeleton mt-3 h-11 w-full rounded-2xl"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ulasan -->
+      <section id="ulasan" class="section" aria-labelledby="reviewTitle">
+        <div class="section-head">
+          <div class="min-w-0">
+            <p class="eyebrow">Google Reviews</p>
+            <h2 id="reviewTitle" class="section-title">Kata pelanggan.</h2>
+            <p class="section-lead">Pengalaman pelanggan yang sudah mencetak dan fotocopy di Aneka Galeri.</p>
+          </div>
+        </div>
+        <div id="reviewGrid" class="review-grid"></div>
+        <div class="mt-5 flex justify-center">
+          <a id="reviewsMapsBtn" href="#" target="_blank" rel="noopener" class="btn btn-secondary">
+            <svg width="18" height="18" aria-hidden="true"><use href="#i-external"></use></svg>
+            Lihat Semua Ulasan di Google Maps
+          </a>
+        </div>
+      </section>
+
+      <!-- Lokasi -->
+      <section id="lokasi" class="section" aria-labelledby="locationTitle">
+        <div class="section-head">
+          <div class="min-w-0">
+            <p class="eyebrow">Lokasi &amp; Jam Buka</p>
+            <h2 id="locationTitle" class="section-title">Mampir ke toko.</h2>
+            <p class="section-lead">Buka setiap hari pukul 08.00–22.00 WIB. Cek peta untuk rute tercepat.</p>
+          </div>
+        </div>
+        <div class="location-grid">
+          <div class="map-card">
+            <iframe id="mapFrame" title="Peta lokasi Aneka Galeri di Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <div class="location-card">
+            <div class="location-row">
+              <span class="location-icon" aria-hidden="true">
+                <svg width="20" height="20"><use href="#i-pin"></use></svg>
+              </span>
+              <div class="min-w-0">
+                <strong>Alamat Toko</strong>
+                <span id="storeAddress">Aneka Galeri — Percetakan &amp; Fotocopy Lengkap</span>
+                <span class="text-[11px]">Buka Google Maps untuk alamat lengkap &amp; rute terbaru.</span>
+              </div>
+            </div>
+            <div class="location-row">
+              <span class="location-icon" aria-hidden="true">
+                <svg width="20" height="20"><use href="#i-clock"></use></svg>
+              </span>
+              <div class="min-w-0">
+                <strong>Jam Operasional</strong>
+                <span>Setiap hari, 08.00 – 22.00 WIB</span>
+                <span id="footerStatus" class="text-[11px] font-bold">Cek status...</span>
+              </div>
+            </div>
+            <div class="location-row">
+              <span class="location-icon" aria-hidden="true">
+                <svg width="20" height="20"><use href="#i-wa"></use></svg>
+              </span>
+              <div class="min-w-0">
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/6285293250165" target="_blank" rel="noopener">0852-9325-0165</a>
+                <span class="text-[11px]">Klik untuk chat langsung dengan admin.</span>
+              </div>
+            </div>
+            <div class="mt-auto flex flex-col gap-2 pt-2">
+              <a id="mapsLinkBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary w-full">
+                <svg width="18" height="18" aria-hidden="true"><use href="#i-pin"></use></svg>
+                Buka di Google Maps
+              </a>
+              <a id="locationWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-secondary w-full">
+                <svg width="18" height="18" aria-hidden="true"><use href="#i-wa"></use></svg>
+                Hubungi Kami
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <div class="page-shell">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="footer-logo" aria-hidden="true">
+                <svg width="20" height="20"><use href="#i-logo"></use></svg>
+              </span>
+              <span>Aneka Galeri</span>
+            </div>
+            <p class="mt-3 max-w-sm text-[13px] leading-relaxed text-muted">Percetakan &amp; fotocopy lengkap untuk kebutuhan pribadi, acara, dan usaha. Cepat, rapi, dan ramah di kantong.</p>
+          </div>
+          <div>
+            <p class="footer-title">Layanan</p>
+            <div class="footer-links">
+              <a href="#menu">Undangan &amp; Acara</a>
+              <a href="#menu">Cetak Foto</a>
+              <a href="#menu">Fotocopy &amp; Dokumen</a>
+              <a href="#menu">Banner, Stiker, Laminating</a>
+            </div>
+          </div>
+          <div>
+            <p class="footer-title">Kontak</p>
+            <div class="footer-links">
+              <a href="https://wa.me/6285293250165" target="_blank" rel="noopener">WhatsApp: 0852-9325-0165</a>
+              <a id="footerMapsLink" href="#" target="_blank" rel="noopener">Google Maps</a>
+              <a href="admin.html">Dashboard Admin</a>
+              <span>Setiap hari · 08.00–22.00 WIB</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year">2026</span> Aneka Galeri. Semua hak dilindungi.</span>
+          <span>Mobile-first · iOS-inspired experience</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav id="bottomNav" class="bottom-nav" aria-label="Navigasi bawah">
+    <div class="bottom-nav-inner">
+      <button type="button" id="bottomNavHome" class="bottom-nav-item" aria-label="Beranda">
+        <svg aria-hidden="true"><use href="#i-home"></use></svg>
+        <span>Beranda</span>
+      </button>
+      <a href="#menu" id="bottomNavCatalog" class="bottom-nav-item" aria-label="Katalog">
+        <svg aria-hidden="true"><use href="#i-store"></use></svg>
+        <span>Katalog</span>
+      </a>
+      <button type="button" id="bottomNavCart" class="bottom-nav-item" aria-label="Buka keranjang">
+        <span class="bottom-nav-icon-wrap">
+          <svg aria-hidden="true"><use href="#i-cart"></use></svg>
+          <span id="bottomNavCartBadge" class="bottom-nav-badge hidden" aria-hidden="true">0</span>
+        </span>
+        <span>Keranjang</span>
+      </button>
+      <button type="button" id="bottomNavHistory" class="bottom-nav-item" aria-label="Riwayat pesanan">
+        <svg aria-hidden="true"><use href="#i-history"></use></svg>
+        <span>Riwayat</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Keranjang & Checkout Bottom Sheet -->
+  <div id="cartSheet" class="sheet" aria-hidden="true">
+    <div class="sheet-backdrop" data-close="cart"></div>
+    <section class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <button type="button" id="cartBackBtn" class="icon-btn hidden" aria-label="Kembali ke keranjang">
+          <svg width="22" height="22" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+        </button>
+        <div class="sheet-title-wrap">
+          <p class="sheet-eyebrow" id="cartEyebrow">Keranjang</p>
+          <h2 id="cartTitle">Pesanan Kamu</h2>
+        </div>
+        <button type="button" id="cartCloseBtn" class="icon-btn" aria-label="Tutup keranjang">
+          <svg width="22" height="22" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+
+      <div class="sheet-scroll">
+        <div id="cartView">
+          <div class="select-all-row">
+            <label class="checkline" for="selectAllItems">
+              <input type="checkbox" id="selectAllItems">
+              <span>Pilih semua</span>
+            </label>
+            <span id="cartItemSummary" class="muted">0 item</span>
+          </div>
+          <div id="cartItems" class="cart-items"></div>
+          <div id="cartEmpty" class="empty-state hidden">
+            <span class="empty-icon" aria-hidden="true">
+              <svg width="28" height="28"><use href="#i-cart"></use></svg>
+            </span>
+            <h3>Keranjang masih kosong</h3>
+            <p>Yuk pilih layanan cetak atau fotocopy dulu. Setelah itu kamu bisa checkout sekaligus via WhatsApp.</p>
+            <button type="button" id="cartEmptyBrowseBtn" class="btn btn-primary btn-sm">Lihat Menu</button>
+          </div>
+        </div>
+
+        <form id="checkoutView" class="hidden" novalidate>
+          <div id="checkoutSummary" class="checkout-summary"></div>
+          <div class="form-stack">
+            <div class="field">
+              <label class="field-label" for="checkoutName">Nama Pemesan</label>
+              <input id="checkoutName" class="input" type="text" name="name" autocomplete="name" placeholder="Contoh: Rina Putri" maxlength="60" required>
+            </div>
+            <div class="field">
+              <label class="field-label" for="checkoutPhone">No. WhatsApp Pemesan</label>
+              <input id="checkoutPhone" class="input tabular" type="tel" inputmode="tel" name="phone" autocomplete="tel" placeholder="08xxxxxxxxxx" maxlength="18" required>
+              <span class="field-hint">Dipakai admin untuk konfirmasi. Boleh format 08... atau 628....</span>
+            </div>
+            <div class="field">
+              <span class="field-label">Metode Pengambilan</span>
+              <div class="method-grid" role="radiogroup" aria-label="Metode pengambilan">
+                <label class="method-option">
+                  <input type="radio" name="fulfillment" value="pickup" checked>
+                  <span class="method-card">
+                    <span class="method-icon" aria-hidden="true">
+                      <svg width="20" height="20"><use href="#i-store"></use></svg>
+                    </span>
+                    <span class="method-copy">
+                      <strong>Ambil di Toko</strong>
+                      <span>Datang ke Aneka Galeri</span>
+                    </span>
+                  </span>
+                </label>
+                <label class="method-option">
+                  <input type="radio" name="fulfillment" value="delivery">
+                  <span class="method-card">
+                    <span class="method-icon" aria-hidden="true">
+                      <svg width="20" height="20"><use href="#i-truck"></use></svg>
+                    </span>
+                    <span class="method-copy">
+                      <strong>Antar / Kirim</strong>
+                      <span>Area terjangkau</span>
+                    </span>
+                  </span>
+                </label>
+              </div>
+            </div>
+            <div class="field hidden" id="addressField">
+              <label class="field-label" for="checkoutAddress">Alamat Pengiriman</label>
+              <textarea id="checkoutAddress" class="textarea" name="address" placeholder="Tulis alamat lengkap: nama jalan, nomor rumah, patokan, RT/RW, kelurahan." maxlength="300"></textarea>
+            </div>
+            <div class="field">
+              <label class="field-label" for="checkoutNote">Catatan Pesanan <span class="font-normal text-muted">(opsional)</span></label>
+              <textarea id="checkoutNote" class="textarea" name="note" placeholder="Contoh: teks undangan, nama mempelai, ukuran foto, jumlah halaman." maxlength="300"></textarea>
+            </div>
+            <p id="checkoutError" class="checkout-error hidden" role="alert"></p>
+            <button type="submit" id="checkoutSubmit" class="btn btn-wa btn-lg w-full">
+              <svg width="18" height="18" aria-hidden="true"><use href="#i-wa"></use></svg>
+              Checkout via WhatsApp
+            </button>
+            <p class="text-center text-[11px] leading-relaxed text-muted">Pesanan disimpan dengan status <strong>Menunggu Konfirmasi</strong>. Stok berkurang otomatis setelah checkout berhasil.</p>
+          </div>
+        </form>
+      </div>
+
+      <div id="cartFooter" class="sheet-footer">
+        <div class="sheet-footer-total">
+          <span>Total terpilih</span>
+          <strong id="cartTotal" class="tabular">Rp0</strong>
+        </div>
+        <button type="button" id="goCheckoutBtn" class="btn btn-primary">Checkout</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Riwayat Pesanan Bottom Sheet -->
+  <div id="historySheet" class="sheet" aria-hidden="true">
+    <div class="sheet-backdrop" data-close="history"></div>
+    <section class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="historyTitle">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <div class="sheet-title-wrap">
+          <p class="sheet-eyebrow">Pesanan Kamu</p>
+          <h2 id="historyTitle">Riwayat Pesanan</h2>
+        </div>
+        <button type="button" id="historyCloseBtn" class="icon-btn" aria-label="Tutup riwayat pesanan">
+          <svg width="22" height="22" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+      <div class="sheet-scroll">
+        <div id="historyList" class="history-list"></div>
+        <div id="historyEmpty" class="empty-state hidden">
+          <span class="empty-icon" aria-hidden="true">
+            <svg width="28" height="28"><use href="#i-history"></use></svg>
+          </span>
+          <h3>Belum ada pesanan</h3>
+          <p>Pesanan yang kamu checkout akan muncul di sini. Statusnya otomatis update setelah admin mengonfirmasi.</p>
+          <button type="button" id="historyEmptyBrowseBtn" class="btn btn-primary btn-sm">Lihat Menu</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Sukses Checkout Modal -->
+  <div id="successModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="success"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+      <div class="modal-icon" aria-hidden="true">
+        <svg width="28" height="28"><use href="#i-check"></use></svg>
+      </div>
+      <h2 id="successTitle" class="modal-title">Pesanan berhasil dibuat</h2>
+      <p class="modal-text">Simpan ID pesanan kamu:</p>
+      <div class="text-center">
+        <span id="successOrderId" class="success-id">AG-00000000-001</span>
+      </div>
+      <p class="modal-text">Status awal <strong>Menunggu Konfirmasi</strong>. Lanjutkan ke WhatsApp agar admin bisa segera memproses pesananmu.</p>
+      <div class="modal-actions">
+        <a id="successWaLink" href="#" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+          <svg width="18" height="18" aria-hidden="true"><use href="#i-wa"></use></svg>
+          Buka WhatsApp
+        </a>
+        <button type="button" id="successHistoryBtn" class="btn btn-secondary">Lihat Riwayat Pesanan</button>
+        <button type="button" id="successCloseBtn" class="btn btn-ghost">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastStack" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

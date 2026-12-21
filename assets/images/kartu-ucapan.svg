@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi kartu ucapan dan aqiqah">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF1F5"/>
+      <stop offset="1" stop-color="#FFE4EC"/>
+    </linearGradient>
+    <linearGradient id="env" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFF4F7"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#9F2D4E" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="520" cy="110" r="110" fill="#FF375F" opacity=".12"/>
+  <circle cx="80" cy="500" r="130" fill="#BF5AF2" opacity=".1"/>
+  <g filter="url(#s)">
+    <rect x="118" y="200" width="364" height="240" rx="22" fill="url(#env)"/>
+    <path d="M118 222l182 132 182-132" fill="none" stroke="#F3C3D0" stroke-width="3"/>
+    <path d="M118 418l130-106M482 418L352 312" fill="none" stroke="#F3C3D0" stroke-width="3"/>
+    <rect x="228" y="128" width="144" height="120" rx="12" fill="#FFFFFF" transform="rotate(-6 300 188)"/>
+    <rect x="242" y="142" width="116" height="92" rx="8" fill="#FFF1F5" transform="rotate(-6 300 188)"/>
+    <path d="M300 178c-10-14-30-6-30 9 0 15 30 31 30 31s30-16 30-31c0-15-20-23-30-9z" fill="#FF375F" transform="rotate(-6 300 188)"/>
+    <circle cx="300" cy="312" r="34" fill="#FF375F" opacity=".12"/>
+    <path d="M300 294c-9-12-26-5-26 8 0 13 26 27 26 27s26-14 26-27c0-13-17-20-26-8z" fill="#FF375F"/>
+  </g>
+  <g fill="#FF375F" opacity=".5">
+    <circle cx="158" cy="150" r="5"/><circle cx="450" cy="170" r="4"/>
+    <circle cx="470" cy="470" r="6"/><circle cx="140" cy="460" r="4"/>
+  </g>
+</svg>

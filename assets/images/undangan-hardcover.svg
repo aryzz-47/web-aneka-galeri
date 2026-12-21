@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi undangan nikah hardcover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF2FF"/>
+      <stop offset="1" stop-color="#DDE8F7"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16233A"/>
+      <stop offset="1" stop-color="#2C4468"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5D48A"/>
+      <stop offset="1" stop-color="#C99B45"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#16233A" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="100" cy="100" r="110" fill="#0A84FF" opacity=".12"/>
+  <circle cx="510" cy="520" r="130" fill="#BF5AF2" opacity=".1"/>
+  <g filter="url(#s)" transform="rotate(5 300 300)">
+    <rect x="134" y="94" width="332" height="412" rx="22" fill="url(#navy)"/>
+    <rect x="150" y="110" width="300" height="380" rx="14" fill="none" stroke="url(#gold)" stroke-width="2"/>
+    <rect x="166" y="126" width="268" height="348" rx="10" fill="none" stroke="#F5D48A" stroke-opacity=".35"/>
+    <path d="M300 190c-40 0-68 27-68 62v116h136V252c0-35-28-62-68-62z" fill="#FFFFFF" opacity=".06"/>
+    <path d="M300 208c-28 0-48 19-48 45v97h96v-97c0-26-20-45-48-45z" fill="none" stroke="url(#gold)" stroke-width="2"/>
+    <text x="300" y="292" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#F5D48A">R &amp; D</text>
+    <text x="300" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="5" fill="#E8D5A8">OUR WEDDING</text>
+    <path d="M300 352c-14-18-40-8-40 12 0 20 40 42 40 42s40-22 40-42c0-20-26-30-40-12z" fill="url(#gold)"/>
+    <text x="300" y="452" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3" fill="#E8D5A8">12 . 12 . 2026</text>
+    <g fill="#F5D48A" opacity=".65">
+      <circle cx="182" cy="160" r="2.5"/><circle cx="418" cy="160" r="2.5"/>
+      <circle cx="182" cy="440" r="2.5"/><circle cx="418" cy="440" r="2.5"/>
+    </g>
+  </g>
+</svg>

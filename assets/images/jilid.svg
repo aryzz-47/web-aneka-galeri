@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ilustrasi jilid lakban dan spiral">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F5F0"/>
+      <stop offset="1" stop-color="#EEF3FA"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A84FF"/>
+      <stop offset="1" stop-color="#0057B8"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1D1D1F" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="100" cy="110" r="100" fill="#0A84FF" opacity=".1"/>
+  <circle cx="510" cy="500" r="120" fill="#FF9F0A" opacity=".1"/>
+  <g filter="url(#s)" transform="rotate(6 300 300)">
+    <rect x="174" y="92" width="252" height="416" rx="10" fill="#FFFFFF"/>
+    <rect x="174" y="92" width="252" height="120" rx="10" fill="url(#cover)"/>
+    <rect x="174" y="200" width="252" height="12" fill="url(#cover)"/>
+    <rect x="204" y="132" width="120" height="10" rx="5" fill="#FFFFFF" opacity=".85"/>
+    <rect x="204" y="154" width="78" height="8" rx="4" fill="#FFFFFF" opacity=".45"/>
+    <g fill="#1D1D1F" opacity=".24">
+      <rect x="204" y="242" width="190" height="9" rx="4.5"/>
+      <rect x="204" y="264" width="160" height="9" rx="4.5"/>
+      <rect x="204" y="286" width="186" height="9" rx="4.5"/>
+      <rect x="204" y="308" width="140" height="9" rx="4.5"/>
+      <rect x="204" y="342" width="190" height="9" rx="4.5"/>
+      <rect x="204" y="364" width="170" height="9" rx="4.5"/>
+      <rect x="204" y="386" width="186" height="9" rx="4.5"/>
+      <rect x="204" y="408" width="120" height="9" rx="4.5"/>
+    </g>
+    <g fill="#B8C4D6">
+      <circle cx="190" cy="128" r="7"/><circle cx="190" cy="154" r="7"/>
+      <circle cx="190" cy="180" r="7"/><circle cx="190" cy="206" r="7"/>
+      <circle cx="190" cy="232" r="7"/><circle cx="190" cy="258" r="7"/>
+      <circle cx="190" cy="284" r="7"/><circle cx="190" cy="310" r="7"/>
+      <circle cx="190" cy="336" r="7"/><circle cx="190" cy="362" r="7"/>
+      <circle cx="190" cy="388" r="7"/><circle cx="190" cy="414" r="7"/>
+      <circle cx="190" cy="440" r="7"/><circle cx="190" cy="466" r="7"/>
+    </g>
+  </g>
+</svg>
