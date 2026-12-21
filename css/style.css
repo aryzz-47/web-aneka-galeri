@@ -2915,6 +2915,14 @@ body.no-scroll .toast-stack {
    Responsive tweaks
    ============================================================ */
 @media (min-width: 768px) {
+  .app-main {
+    padding-top: calc(env(safe-area-inset-top) + 108px);
+  }
+
+  body.nav-expanded .app-main {
+    padding-top: calc(env(safe-area-inset-top) + 164px);
+  }
+
   .page-shell {
     padding-left: 24px;
     padding-right: 24px;

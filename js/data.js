@@ -18,33 +18,49 @@
 
   // ============================================================
   // SEMUA PATH GAMBAR ADA DI SINI.
-  // Saat foto asli sudah siap, cukup ganti path di bawah
-  // (contoh: 'assets/images/hero.jpg') atau ganti file SVG-nya.
+  // Foto asli tersimpan lokal di assets/images/ (lisensi Pexels).
+  // Jika gagal dimuat, gambar jatuh ke fallback.svg.
   // ============================================================
   const IMAGES = {
-    hero: 'assets/images/hero.svg',            // GANTI DENGAN FOTO ASLI: 'assets/images/hero.jpg'
-    logo: 'assets/images/favicon.svg',         // GANTI DENGAN LOGO ASLI: 'assets/images/logo.png'
-    fallback: 'assets/images/fallback.svg',    // fallback jika gambar gagal dimuat
+    hero: 'assets/images/hero.jpg',
+    logo: 'assets/images/favicon.svg',
+    fallback: 'assets/images/fallback.svg',
     products: {
-      undanganSoftcover: 'assets/images/undangan-softcover.svg',   // GANTI DENGAN FOTO ASLI: 'assets/images/undangan-softcover.jpg'
-      undanganHardcover: 'assets/images/undangan-hardcover.svg',   // GANTI DENGAN FOTO ASLI: 'assets/images/undangan-hardcover.jpg'
-      undanganSyukuran: 'assets/images/undangan-syukuran.svg',     // GANTI DENGAN FOTO ASLI: 'assets/images/undangan-syukuran.jpg'
-      kartuUcapan: 'assets/images/kartu-ucapan.svg',               // GANTI DENGAN FOTO ASLI: 'assets/images/kartu-ucapan.jpg'
-      foto2r: 'assets/images/foto-2r.svg',                         // GANTI DENGAN FOTO ASLI: 'assets/images/foto-2r.jpg'
-      foto10r: 'assets/images/foto-10r.svg',                       // GANTI DENGAN FOTO ASLI: 'assets/images/foto-10r.jpg'
-      pasFoto: 'assets/images/pas-foto.svg',                       // GANTI DENGAN FOTO ASLI: 'assets/images/pas-foto.jpg'
-      fotocopy: 'assets/images/fotocopy.svg',                      // GANTI DENGAN FOTO ASLI: 'assets/images/fotocopy.jpg'
-      printWarna: 'assets/images/print-warna.svg',                 // GANTI DENGAN FOTO ASLI: 'assets/images/print-warna.jpg'
-      jilid: 'assets/images/jilid.svg',                            // GANTI DENGAN FOTO ASLI: 'assets/images/jilid.jpg'
-      banner: 'assets/images/banner.svg',                          // GANTI DENGAN FOTO ASLI: 'assets/images/banner.jpg'
-      stiker: 'assets/images/stiker.svg',                          // GANTI DENGAN FOTO ASLI: 'assets/images/stiker.jpg'
-      laminating: 'assets/images/laminating.svg'                   // GANTI DENGAN FOTO ASLI: 'assets/images/laminating.jpg'
+      undanganSoftcover: 'assets/images/undangan-softcover.jpg',
+      undanganHardcover: 'assets/images/undangan-hardcover.jpg',
+      undanganSyukuran: 'assets/images/undangan-syukuran.jpg',
+      kartuUcapan: 'assets/images/kartu-ucapan.jpg',
+      foto2r: 'assets/images/foto-2r.jpg',
+      foto10r: 'assets/images/foto-10r.jpg',
+      pasFoto: 'assets/images/pas-foto.jpg',
+      fotocopy: 'assets/images/fotocopy.jpg',
+      printWarna: 'assets/images/print-warna.jpg',
+      jilid: 'assets/images/jilid.jpg',
+      banner: 'assets/images/banner.jpg',
+      stiker: 'assets/images/stiker.jpg',
+      laminating: 'assets/images/laminating.jpg'
     },
     reviews: {
-      rina: 'assets/images/avatar-1.svg',      // GANTI DENGAN FOTO ASLI: 'assets/images/review-rina.jpg'
-      dimas: 'assets/images/avatar-2.svg',     // GANTI DENGAN FOTO ASLI: 'assets/images/review-dimas.jpg'
-      sari: 'assets/images/avatar-3.svg'       // GANTI DENGAN FOTO ASLI: 'assets/images/review-sari.jpg'
+      rina: 'assets/images/avatar-1.jpg',
+      dimas: 'assets/images/avatar-2.jpg',
+      sari: 'assets/images/avatar-3.jpg'
     }
+  };
+
+  const LEGACY_PRODUCT_IMAGES = {
+    'assets/images/undangan-softcover.svg': IMAGES.products.undanganSoftcover,
+    'assets/images/undangan-hardcover.svg': IMAGES.products.undanganHardcover,
+    'assets/images/undangan-syukuran.svg': IMAGES.products.undanganSyukuran,
+    'assets/images/kartu-ucapan.svg': IMAGES.products.kartuUcapan,
+    'assets/images/foto-2r.svg': IMAGES.products.foto2r,
+    'assets/images/foto-10r.svg': IMAGES.products.foto10r,
+    'assets/images/pas-foto.svg': IMAGES.products.pasFoto,
+    'assets/images/fotocopy.svg': IMAGES.products.fotocopy,
+    'assets/images/print-warna.svg': IMAGES.products.printWarna,
+    'assets/images/jilid.svg': IMAGES.products.jilid,
+    'assets/images/banner.svg': IMAGES.products.banner,
+    'assets/images/stiker.svg': IMAGES.products.stiker,
+    'assets/images/laminating.svg': IMAGES.products.laminating
   };
 
   const CATEGORIES = [
@@ -325,7 +341,16 @@
       writeJSON(KEYS.products, seeded);
       return seeded;
     }
-    return stored;
+
+    let migrated = false;
+    const products = stored.map(function (product) {
+      const replacement = product && LEGACY_PRODUCT_IMAGES[product.image];
+      if (!replacement) return product;
+      migrated = true;
+      return Object.assign({}, product, { image: replacement });
+    });
+    if (migrated) writeJSON(KEYS.products, products);
+    return products;
   }
 
   function saveProducts(products) {
